@@ -1,0 +1,31 @@
+<Window x:Class="ClubControlAcceso.Views.VentanaCamara"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tomar Foto del Socio"
+        Height="520" Width="640"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#0F172A"
+        KeyDown="Window_KeyDown"
+        Closed="Window_Closed">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="Black" CornerRadius="10" ClipToBounds="True" BorderBrush="#334155" BorderThickness="2">
+            <Image x:Name="ImgPreview" Stretch="Uniform"/>
+        </Border>
+
+        <StackPanel Grid.Row="1" Margin="0,14,0,0" HorizontalAlignment="Center">
+            <TextBlock Text="Presioná la BARRA ESPACIADORA para sacar la foto (o ESC para cancelar)"
+                       Foreground="#38BDF8" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="📸 Capturar Foto (Espacio)" Height="36" Padding="18,0" Background="#16A34A" Foreground="White"
+                        FontWeight="Bold" BorderThickness="0" Click="BtnCapturar_Click"/>
+                <Button Content="Cancelar" Height="36" Padding="16,0" Margin="10,0,0,0" Click="BtnCancelar_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
